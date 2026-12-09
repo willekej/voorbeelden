@@ -5,9 +5,9 @@ strong{
 span{
 	color:red;
 	text-decoration:underline;
-	display:inline-block;
 	height:50px;
 	border:1px solid red;
+	display:inline-block;
 }
 
 

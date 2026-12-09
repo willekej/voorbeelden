@@ -1,0 +1,10 @@
+div{
+	border:1px solid red;
+	width:40%;
+	height:40%;
+	padding:20px;
+}
+
+span{
+  font-size:2em;
+}
