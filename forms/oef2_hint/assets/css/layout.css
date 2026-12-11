@@ -1,0 +1,47 @@
+* {
+    box-sizing: border-box;
+}
+
+form {
+    width: 600px;
+    margin: auto;
+    padding: 10px;
+}
+
+input[type="submit"], input[type="text"], textarea{
+    width: 100%;
+}
+
+body{
+    background-color: #feffe8;
+}
+
+
+.row {
+    width:100%;
+    display:flex;
+    flex-flow: row wrap;
+    align-items:center;
+}
+  
+.col{
+  margin: 0.3em 0;
+}
+
+
+.col{
+  margin: 0.3em 0;
+}
+
+.col-1  { flex: 0 1 calc( 1 * 100% / 12 - 11em / 12); }
+.col-2  { flex: 0 1 calc( 2 * 100% / 12 - 10em / 12); }
+.col-3  { flex: 0 1 calc( 3 * 100% / 12 -  9em / 12); }
+.col-4  { flex: 0 1 calc( 4 * 100% / 12 -  8em / 12); }
+.col-5  { flex: 0 1 calc( 5 * 100% / 12 -  7em / 12); }
+.col-6  { flex: 0 1 calc( 6 * 100% / 12 -  6em / 12); }
+.col-7  { flex: 0 1 calc( 7 * 100% / 12 -  5em / 12); }
+.col-8  { flex: 0 1 calc( 8 * 100% / 12 -  4em / 12); }
+.col-9  { flex: 0 1 calc( 9 * 100% / 12 -  3em / 12); }
+.col-10 { flex: 0 1 calc(10 * 100% / 12 -  2em / 12); }
+.col-11 { flex: 0 1 calc(11 * 100% / 12 -  1em / 12); }
+.col-12 { flex: 0 1 100%; }
